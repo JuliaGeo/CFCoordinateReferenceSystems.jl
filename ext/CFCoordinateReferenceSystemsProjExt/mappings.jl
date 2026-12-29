@@ -50,21 +50,21 @@ const PROJJSON_METHOD_NAME_MAP = Dict{String,Function}(
 
 # Copied from PROJ so we dont have to call it for something so trivial
 const PRIME_MERIDIAN_LONGITUDE = LittleDict(
-    "Copenhagen" => 12.34399,
+    "Copenhagen" => 12.57775,
     "Greenwich" => 0.0,
-    "Lisbon" => -9.0754862,
-    "Paris" => 2.5969213,
-    "Bogota" => -74.04513,
-    "Madrid" => -3.411455,
-    "Rome" => 12.27084,
-    "Bern" => 7.26225,
-    "Jakarta" => 106.482779,
-    "Ferro" => -17.4,
-    "Brussels" => 4.220471,
-    "Stockholm" => 18.03298,
-    "Athens" => 23.4258815,
-    "Oslo" => 10.43225,
-    "Paris RGS" => 2.201395,
+    "Lisbon" => -9.131906111,
+    "Paris" => 2.33722917,
+    "Bogota" => -74.080916667,
+    "Madrid" => -3.687375,
+    "Rome" => 12.452333333,
+    "Bern" => 7.439583333,
+    "Jakarta" => 106.807719444,
+    "Ferro" => -17.666666667,
+    "Brussels" => 4.367975,
+    "Stockholm" => 18.058277778,
+    "Athens" => 23.7163375,
+    "Oslo" => 10.722916667,
+    "Paris RGS" => 2.337208333,
 )
 
 const UNIT_DEGREE = "degree" 
